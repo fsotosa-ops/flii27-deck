@@ -389,3 +389,49 @@ body { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overf
 .rm-q li { font-size: 24px; line-height: 1.35; padding: 16px 18px; border-radius: 14px; background: #fff; border: 1px solid rgba(20, 18, 40, .12); text-wrap: balance; }
 .rm-q li.flii { border: 2px solid var(--acento); background: rgba(124, 92, 255, .07); }
 .rm-q li em { display: inline-block; font-style: normal; font-size: 15px; font-weight: 800; letter-spacing: .06em; color: #fff; background: var(--acento); padding: 3px 9px; border-radius: 999px; margin: 0 10px 6px 0; vertical-align: middle; }
+
+
+/* =====================================================================
+   v3h: voz-merida como Gantt de consultora y cierre con la North Star
+   ===================================================================== */
+.cab.cab-g .tit { font-size: 54px; max-width: 34ch; line-height: 1.1; }
+.gantt { position: absolute; left: 140px; right: 140px; top: 372px; --gris: #8C899C; --linea: #DAD7E6; }
+.gcab, .gf { display: grid; grid-template-columns: 360px 1280px; }
+.gcab .gt { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 2px solid var(--tinta-c); }
+.gq { padding: 0 0 12px 18px; border-left: 1px solid var(--linea); }
+.gq small { display: block; font-size: 17px; font-weight: 600; letter-spacing: .06em; color: var(--gris); font-variant-numeric: tabular-nums; }
+.gq b { display: block; font-size: 24px; font-weight: 600; color: var(--tinta-c); margin-top: 4px; }
+.gf { height: 118px; border-bottom: 1px solid var(--linea); }
+.gn { font-size: 24px; font-weight: 600; color: var(--tinta-c); align-self: center; padding-right: 24px; }
+.gf .gt { position: relative; background: repeating-linear-gradient(90deg, var(--linea) 0 1px, transparent 1px 320px); }
+.gb { position: absolute; top: 40px; height: 4px; background: #C9C5D8; border-radius: 2px; }
+.gh { position: absolute; top: 42px; width: 0; }
+.gh i { position: absolute; left: -9px; top: -9px; width: 18px; height: 18px; background: var(--gris); transform: rotate(45deg); transition: background .5s ease; }
+.gh span { position: absolute; left: 0; top: 20px; transform: translateX(-50%); width: 250px; text-align: center; font-size: 18px; line-height: 1.25; color: var(--suave-c); transition: color .5s ease; }
+.gflii { position: absolute; top: -34px; height: 586px; width: 0; border-left: 2px dashed var(--acento-c); }
+.gflii span { position: absolute; left: 0; top: -6px; transform: translate(-50%, -100%); white-space: nowrap; font-size: 18px; font-weight: 700; color: var(--acento-c); letter-spacing: .02em; background: var(--fondo-c); padding: 0 10px; }
+.gflii.p { transform: none; }
+.gantt:has(.gflii.ver) .gh.acel i { background: var(--acento-c); }
+.gantt:has(.gflii.ver) .gh.acel span { color: var(--acento-c); font-weight: 600; }
+
+#cierre .firma { display: none; }
+#cierre .fuente { left: 140px; }
+.cierre2 { position: absolute; left: 140px; right: 140px; top: 150px; }
+.c2-frase { font-size: 84px; line-height: 1.06; max-width: 23ch; }
+.c2-datos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 84px; }
+.c2-datos > div { border-top: 2px solid var(--borde-o); padding-top: 22px; }
+.c2-datos b { display: block; font-size: 40px; font-weight: 700; letter-spacing: -.03em; color: var(--tinta-o); }
+.c2-datos span { display: block; font-size: 24px; color: var(--suave-o); margin-top: 8px; }
+.c2-ns { margin-top: 64px; font-size: 24px; color: var(--suave-o); }
+.c2-ns small { font-size: 17px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); margin-right: 18px; }
+.c2-logos { display: flex; align-items: center; gap: 32px; margin-top: 70px; }
+.c2-logos .c2-suma { height: 38px; }
+.c2-logos i { width: 1px; height: 52px; background: var(--borde-o); }
+.c2-logos .c2-red { height: 54px; }
+.c2-logos span { margin-left: auto; font-size: 24px; font-weight: 500; color: var(--suave-o); }
+.gf { position: relative; z-index: 1; }
+.gflii { z-index: 0; }
+.gh span em { font-style: normal; background: var(--fondo-c); padding: 0 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.gh i { z-index: 1; }
+.gantt { top: 388px; }
+.cierre2 { top: 200px; }
