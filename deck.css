@@ -435,3 +435,15 @@ body { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overf
 .gh i { z-index: 1; }
 .gantt { top: 388px; }
 .cierre2 { top: 200px; }
+
+/* v3i: lema de portada y ciclo operativo en dos-caminos */
+.port-txt .wm { margin-bottom: 28px; }
+.port-txt .lema { font-size: 28px; margin-bottom: 40px; }
+.ciclo { position: absolute; left: 1150px; top: 64px; width: 630px; display: flex; flex-direction: column; gap: 6px; }
+.ciclo small { font-size: 16px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--suave-c); margin-bottom: 4px; }
+.ciclo span { font-size: 20px; line-height: 1.2; color: var(--tinta-c); background: #fff; border: 1px solid #E2DEF3; border-radius: 999px; padding: 6px 18px 6px 42px; position: relative; align-self: flex-start; }
+.ciclo span::before { content: "→"; position: absolute; left: 18px; color: var(--acento); font-weight: 700; }
+.ciclo span:first-of-type::before { content: "●"; font-size: 13px; top: 10px; }
+.ciclo span.fin { background: var(--resalte); border-color: transparent; color: var(--acento); font-weight: 600; }
+.ciclo span.fin::before { content: "↺"; }
+.caso { position: absolute; left: 140px; top: 50px; font-size: 16px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); border: 1.5px solid var(--acento); border-radius: 999px; padding: 5px 14px; }
