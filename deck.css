@@ -348,3 +348,34 @@ body { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overf
 .rayos .hub-pulso { fill: none; stroke: rgba(124, 92, 250, .6); stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: pulso-hub 1.8s ease-out infinite; }
 @keyframes pulso-hub { from { transform: scale(1); opacity: .9; } to { transform: scale(1.7); opacity: 0; } }
 .hub-lap { z-index: 3; }
+
+/* v3e · Visión: North Star + ruta de 4 trimestres (OKR) */
+.tit.ns { font-size: 58px; max-width: 34ch; }
+.ruta { position: absolute; left: 140px; top: 590px; width: 1640px; height: 330px; }
+.ruta .riel { position: absolute; left: 0; right: 0; top: 13px; height: 4px; background: var(--borde-o); border-radius: 2px; }
+.ruta .tramo { position: absolute; top: 13px; width: 410px; height: 4px; background: var(--acento); border-radius: 2px; }
+.ruta .tramo.p { opacity: 1; transform: scaleX(0); transform-origin: left center; transition: transform .8s var(--curva); }
+.ruta .tramo.p.ver { transform: scaleX(1); }
+.ruta .nodo { position: absolute; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--fondo-o); border: 3px solid #4A4370; }
+.ruta .nodo.on { left: 0; background: var(--acento); border-color: #C9B8FF; box-shadow: 0 0 0 10px rgba(167, 139, 250, .18); }
+.ruta .q { position: absolute; top: 0; width: 370px; padding-top: 62px; }
+.ruta .q small { display: block; font-size: 22px; font-weight: 600; color: var(--suave-o); letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.ruta .q b { display: block; font-size: 46px; font-weight: 700; letter-spacing: -.03em; line-height: 1.1; margin: 6px 0 14px; }
+.ruta .q span { display: block; font-size: 25px; line-height: 1.35; color: var(--suave-o); text-wrap: balance; }
+.ruta .pin { position: absolute; top: -92px; transform: translate(-50%, 24px); margin-left: 15px; }
+.ruta .pin.ver { transform: translateX(-50%); }
+.ruta .pin span { display: block; font-size: 22px; font-weight: 700; color: var(--fondo-o); background: var(--acento); padding: 10px 18px; border-radius: 999px; white-space: nowrap; }
+.ruta .pin::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 40px; background: var(--acento); }
+
+/* v3e · Mérida en mis OKR */
+.krs { position: absolute; left: 140px; top: 320px; width: 960px; display: flex; flex-direction: column; }
+.kr { padding: 22px 0 24px; border-bottom: 1px solid var(--borde-c); }
+.kr:last-child { border-bottom: 0; }
+.kr-et { display: flex; align-items: center; gap: 14px; font-size: 22px; font-weight: 600; color: var(--suave-c); }
+.kr-et .q { color: var(--acento); background: var(--resalte); padding: 5px 12px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.kr-et .ca { font-style: normal; font-size: 16px; font-weight: 700; color: var(--suave-c); border: 1.5px solid var(--borde-c); width: 28px; height: 28px; display: inline-grid; place-items: center; border-radius: 50%; }
+.kr b { display: block; margin-top: 10px; font-size: 36px; font-weight: 700; letter-spacing: -.02em; line-height: 1.15; text-wrap: balance; }
+.cred { position: absolute; right: 140px; top: 320px; width: 520px; background: var(--sup-c); border: 1px solid var(--borde-c); border-radius: 22px; padding: 22px; box-shadow: 0 30px 70px -40px rgba(20, 17, 42, .4); }
+.cred-et { font-size: 22px; font-weight: 700; color: var(--tinta-c); margin-bottom: 16px; }
+.cred-foto { display: block; width: 100%; border-radius: 12px; }
+.cred-pie { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; font-size: 19px; color: var(--suave-c); }
